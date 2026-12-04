@@ -23,7 +23,7 @@ permissions: {}
 
 jobs:
   build:
-    uses: adriangalilea/ci/.github/workflows/node.yml@e46001ace22a41eec718217045df254cc9fb54cd # v1.4.0
+    uses: adriangalilea/ci/.github/workflows/node.yml@4cfda79ae6dbfedbb39ce78ab6ea6630f9700b5a # v2.0.1
     with:
       directory: cli
       tag-prefix: cli-
